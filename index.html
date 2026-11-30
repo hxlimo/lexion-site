@@ -105,7 +105,7 @@
   .phare li { padding-left: 28px; position: relative; }
   .phare li::before { content: ""; position: absolute; left: 0; top: .55em; width: 14px; height: 2px; background: var(--turquoise-vif); }
   .chiffres { display: flex; gap: 36px; flex-wrap: wrap; }
-  .chiffres b { display: block; font: 800 2rem var(--titre); color: var(--turquoise-vif); }
+  .chiffres b { display: block; font: 800 2.2rem/1.1 var(--titre); color: var(--turquoise-vif); }
   .chiffres span { font-size: .85rem; color: var(--gris); }
   .ecrans { position: relative; z-index: 1; display: flex; justify-content: center; }
 
@@ -132,12 +132,12 @@
 
   /* Contact */
   .contact { margin-block: 40px 120px; border-radius: 40px; padding: 80px 64px; background:
-      radial-gradient(50% 80% at 100% 0%, rgba(123,47,247,0.5), transparent 70%), var(--turquoise); color: var(--nuit); display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 40px; align-items: center; }
+      radial-gradient(50% 80% at 100% 0%, rgba(123,47,247,0.5), transparent 70%), var(--turquoise); color: var(--nuit); display: grid; grid-template-columns: 1fr auto; gap: 48px; align-items: center; }
   .contact .etiquette { color: var(--nuit); opacity: .7; }
   .contact h2 { margin: 16px 0 18px; }
   .contact p { margin: 0; font-size: 1.1rem; max-width: 30em; }
   .coord { display: grid; gap: 14px; }
-  .coord a { display: flex; align-items: center; gap: 14px; text-decoration: none; background: var(--nuit); color: var(--blanc); padding: 18px 22px; border-radius: 18px; font: 500 15px var(--mono); transition: transform .2s; word-break: break-all; }
+  .coord a { display: flex; align-items: center; gap: 14px; text-decoration: none; background: var(--nuit); color: var(--blanc); padding: 18px 22px; border-radius: 18px; font: 500 15px var(--mono); transition: transform .2s; overflow-wrap: anywhere; }
   .coord a:hover { transform: translateX(6px); }
   .coord svg { flex: none; width: 22px; height: 22px; }
 
